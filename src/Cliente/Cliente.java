@@ -39,8 +39,9 @@ public class Cliente {
     /*Funcion para desconectar del servidor*/
     public void desconectar(){
         try {
-            server.desregistrarCliente(idCliente);
-            System.out.println("Cliente desconectado del servidor");
+            if (server != null) {
+                server.desregistrarCliente(idCliente);
+                server = null;}
         } catch (RemoteException e) {
             System.err.println("[CLIENTE] ERROR: " + e.getMessage());
         }
@@ -116,6 +117,9 @@ public class Cliente {
     /*Compruebo que el servidor esta activo*/
     public boolean estaServidorActivo(){
         try {
+            if (server == null) {
+                return false;
+            }
             return server.isServerActivo();
         }catch (RemoteException e){
             System.err.println(" ERROR en cliente  a la hora de comprobar si el servidor esta activo: " + e.getMessage());

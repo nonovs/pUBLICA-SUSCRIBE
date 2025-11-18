@@ -40,8 +40,8 @@ public class ClienteCallback extends UnicastRemoteObject implements ClienteCallb
                 datos.getPorcentajeCambio()
         );
 
-        System.out.println("[CLIENT-CALLBACK] Mensaje: " + mensage);
-        System.out.println("[CLIENT-CALLBACK] GUI es null: " + (clienteGUI == null));
+        System.out.println(" Mensaje: " + mensage);
+        System.out.println(" GUI es null: " + (clienteGUI == null));
 
         if (clienteGUI != null) {
             System.out.println("Llamando a GUI.()");

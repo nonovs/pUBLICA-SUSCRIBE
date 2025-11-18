@@ -29,41 +29,26 @@ public class Avisos implements Serializable {
         return id;
     }
 
-    public void setId(String id) {
-        this.id = id;
-    }
 
     public String getSimbolo() {
         return simbolo;
     }
 
-    public void setSimbolo(String simbolo) {
-        this.simbolo = simbolo;
-    }
 
     public TipoAviso getTipo() {
         return tipo;
     }
 
-    public void setTipo(TipoAviso tipo) {
-        this.tipo = tipo;
-    }
 
     public double getUmbral() {
         return umbral;
-    }
-
-    public void setUmbral(double umbral) {
-        this.umbral = umbral;
     }
 
     public String getIdCliente() {
         return idCliente;
     }
 
-    public void setIdCliente(String idCliente) {
-        this.idCliente = idCliente;
-    }
+
 
 
     public boolean AvisoActivo(double precioActual){

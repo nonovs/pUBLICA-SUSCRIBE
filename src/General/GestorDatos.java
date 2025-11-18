@@ -58,9 +58,7 @@ public class GestorDatos implements Serializable {
         return simbolo;
     }
 
-    public void setSimbolo(String simbolo) {
-        this.simbolo = simbolo;
-    }
+
 
     @Override
     public String toString() {

@@ -27,15 +27,15 @@ public class GUICliente extends JFrame {
     private Timer temporizadorActualizacion;
 
     public GUICliente() {
-        super("Sistema de Alertas Bursátiles - IBEX 35");
-        System.out.println("[INTERFAZ-CLIENTE] Constructor iniciado");
+        super("Sistema de Alertas  - IBEX 35");
+        System.out.println("iniciado");
 
         try {
             cliente = new Cliente();
             cliente.getCallback().setGUI(this);
-            System.out.println("[INTERFAZ-CLIENTE] Cliente creado");
+            System.out.println("Cliente creado");
         } catch (RemoteException e) {
-            System.err.println("[INTERFAZ-CLIENTE] ERROR: " + e.getMessage());
+            System.err.println("ERROR: " + e.getMessage());
             e.printStackTrace();
             JOptionPane.showMessageDialog(this,
                     "Error al crear el cliente: " + e.getMessage(),
